@@ -141,12 +141,14 @@ Me interesa participar en las diferentes etapas del ciclo de desarrollo: desde e
 #### 📚 Knowledge acquired
 
 **Scrum & Agile Methodologies**
+
 - Fundamentals of Agile project management.
 - Scrum roles, events and artifacts.
 - Sprint planning and iterative development.
 - Team collaboration and continuous improvement.
 
 **AWS Cloud Foundations**
+
 - Cloud Computing concepts.
 - AWS global infrastructure fundamentals.
 - Core cloud services and their applications.
@@ -160,7 +162,7 @@ Me interesa participar en las diferentes etapas del ciclo de desarrollo: desde e
 
 <div align="center">
 
-<img src="https://ghstats.dev/api/card?username=JhonOlivera&theme=dark" alt="GitHub Stats de JhonOlivera" />
+<img src="https://github-readme-stats.vercel.app/api?username=JhonOlivera&show_icons=true&theme=dark&title_color=2F81F7&icon_color=2F81F7" alt="GitHub Stats de JhonOlivera" />
 
 </div>
 
