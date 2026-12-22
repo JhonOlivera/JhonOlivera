@@ -22,7 +22,7 @@
 
 ### 👋 Sobre mí
 
-Soy **Jhon Edwin Olivera**, estudiante de **Ingeniería de Sistemas (6.º semestre)** en la Universidad de Ibagué, Colombia 🇨🇴.
+Soy **Jhon Edwin Olivera**, estudiante de **Ingeniería de Sistemas (7.º semestre)** en la Universidad de Ibagué, Colombia 🇨🇴.
 
 Me interesa el desarrollo de software, la arquitectura de soluciones tecnológicas y la construcción de aplicaciones que resuelvan problemas reales.
 
